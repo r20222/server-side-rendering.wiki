@@ -14,6 +14,18 @@ Wat ik heb gemaakt voor Vini Mini in de vorige sprints komt gedeeltelijk overeen
 
 Ik heb nu gekozen voor user-story '#20: Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen.'
 
+Om een zo goed mogelijk idee te krijgen over wat ik wil gaan ontwerpen heb ik in de API gekeken welke gegevens ik allemaal kan gaan gebruiken.
+
+Belangrijke info uit de API die ik kan gebruiken voor #20:
+* 5 verschillende producten
+* beschrijving product
+* verschillende aantal stappen
+* afbeeldingen/plaatjes
+* tips, belangrijk om te vermelden, dus ergens duidelijk op de pagina
+* 1 product is anders dan de anderen, het pindapresentje 
+
+
+
 ## Ontwerpen
 ## Bouwen
 ## Integreren
