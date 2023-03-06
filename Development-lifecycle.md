@@ -25,6 +25,7 @@ Belangrijke info uit de API die ik kan gebruiken voor #20:
 * 1 product is anders dan de anderen, het pindapresentje 
 
 
+Helaas hebben we geen gesprek gevoerd vandaag met Vini Mini, dus hebben we gezamenlijk de informatie die we nu hebben doorgenomen met elkaar, en de API bekeken.
 
 ## Ontwerpen
 ## Bouwen
