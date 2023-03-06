@@ -1,0 +1,20 @@
+## Analyseren
+
+Bij het analyseren van de opdracht ben ik dingen te weten gekomen zoals:
+* Er bestaat al een API met informatie/data van Vini Mini
+* Iedereen uit ons groepje gaat individueel aan een userstory werken
+* De opdracht is om een user story te gaan uitwerken, gebruikmakend van de dynamische data uit de API (maak een overzichtpagina)
+* Je kan kiezen uit user-story #23, #20 of #12
+* Het is het beste om helemaal opnieuw een pagina te ontwerpen en bouwen, maak gebruik van node.js
+
+
+Omdat ik niet veranderd ben van opdrachtgever heb ik al een debriefing van ViniMini geschreven.
+
+Wat ik heb gemaakt voor Vini Mini in de vorige sprints komt gedeeltelijk overeen met user story '#12: Als ouder wil ik in mijn agenda stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven.' Ik heb namelijk al een agenda gemaakt met een logboek waarin stappen afgevinkt kunnen worden. Daarom lijk het mij op dit moment ook leuk om misschien aan een andere user-story te gaan werken en eventueel later nog verder te gaan met de kalender, maar dan wil ik de kalender en logboek helemaal anders omdat ik het logboek nu iet zo mooi vind.
+
+Ik heb nu gekozen voor user-story '#20: Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen.'
+
+## Ontwerpen
+## Bouwen
+## Integreren
+## Testen
