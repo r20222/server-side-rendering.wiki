@@ -36,7 +36,7 @@ Bekijk hieronder een aantal schetsen die ik heb gemaakt:
 ![IMG_20230307_174145 3131](https://user-images.githubusercontent.com/101579892/223490042-09819da3-0f64-4557-aaa7-206a68a7fa3a.jpg)
 
 Bekijk hieronder een aantal Figma ontwerpen die ik heb gemaakt:
-![image](https://user-images.githubusercontent.com/101579892/223490257-8cdf48f2-5a27-413b-a11d-4ee3d90830b0.png)
+![image](https://user-images.githubusercontent.com/101579892/223491197-9dfaeae0-e3b3-472b-b6b1-fea743b2cfaa.png)
 ![image](https://user-images.githubusercontent.com/101579892/223490482-0ef6be8b-f026-46f7-88e7-a4dfef8eddb2.png)
 
 Ik wil dat wanneer je op een product klikt je kan kiezen om de informatie of het stappenplan te lezen. Deze info blijft in dezelfde container maar kan je scrollen. ( Misschien moet er nog een winkelwagen knop bij.)
