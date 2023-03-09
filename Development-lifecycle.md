@@ -61,6 +61,10 @@ Tijdens het bouwen ben ik al verschillende errors tegen gekomen. Maar ik heb ook
 
 In de bovenstaande code kan je een functie lezen die wordt uitgevoerd. Voor elke category word deze functie in gang gezet. Vervolgens wordt de titel weergegeven in `<h2>` en wordt de juiste `img` toegevoegd door `src="/<%=category.titel%>.png">`.
 
+### Probleem data ophalen naar eenzelfde bestand
+
+Ik heb geprobeerd om 2 data routes te sturen naar 1 ejs bestand, helaas lukte dit niet. Mijn idee was om een article te maken met alle tips bovenin.
+
 
 ## Integreren
 ## Testen
