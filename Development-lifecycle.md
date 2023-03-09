@@ -41,6 +41,26 @@ Bekijk hieronder een aantal Figma ontwerpen die ik heb gemaakt:
 
 Ik wil dat wanneer je op een product klikt je kan kiezen om de informatie of het stappenplan te lezen. Deze info blijft in dezelfde container maar kan je scrollen. ( Misschien moet er nog een winkelwagen knop bij.)
 
+Na de les van woensdag heb ik besloten om eerst te filteren op categorie voordat je de verschillende producten te zien krijgt.
+
 ## Bouwen
+
+Tijdens het bouwen ben ik al verschillende errors tegen gekomen. Maar ik heb ook een idee weten uit te werken waar ik heel blij mee ben omdat het gelukt is. Bekijk de volgende code:
+
+```ejs
+  <% categories.forEach(category => { %>
+
+    <a class="article-a" href="/<%= category.titel %>">
+        <article>
+            <h2><%= category.titel %></h2>
+            <img class="article-img" src="/<%=category.titel%>.png">
+        </article>
+    </a>
+<% }); %>
+```
+
+In de bovenstaande code kan je een functie lezen die wordt uitgevoerd. Voor elke category word deze functie in gang gezet. Vervolgens wordt de titel weergegeven in `<h2>` en wordt de juiste `img` toegevoegd door `src="/<%=category.titel%>.png">`.
+
+
 ## Integreren
 ## Testen
