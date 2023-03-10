@@ -45,6 +45,33 @@ Na de les van woensdag heb ik besloten om eerst te filteren op categorie voordat
 
 ## Bouwen
 
+Best practices:
+* DRY, don't repeat yourself
+* Naamgeving, kebab-case, camelCase
+* witruimtes
+* custom properties, :root voor CSS, const/let voor JS
+* comments toevoegen met uitleg
+* format met bijv. prettier
+* @mediaqueries voor responsiveness
+* @keyframes voor animaties
+* rem & em ipv px
+
+ontwerpen:
+* Figma voor ontwerpen
+* Wireflow
+
+analyseren:
+* debriefing
+
+integreren:
+* Github pages
+* HTML/CSS bestanden met elkaar samenvoegen in github
+
+testen:
+* user-test
+* user-scenarios
+
+
 Tijdens het bouwen ben ik al verschillende errors tegen gekomen. Maar ik heb ook een idee weten uit te werken waar ik heel blij mee ben omdat het gelukt is. Bekijk de volgende code:
 
 ```ejs
