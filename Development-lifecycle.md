@@ -92,6 +92,87 @@ In de bovenstaande code kan je een functie lezen die wordt uitgevoerd. Voor elke
 
 Ik heb geprobeerd om 2 data routes te sturen naar 1 ejs bestand, helaas lukte dit niet. Mijn idee was om een article te maken met alle tips bovenin.
 
+### Overlay menu
+
+Ik wilde heel graag een overlay menu maken zoals op de officiele vini mini website bij de mobile mode. Ik heb dit weten te maken met de volgende code. Ik heb hier Met JavaScript een addEventListener toegevoegd, waardoor als je op het menu klikt een functie uitvoerd die een class toevoegd waardoor de overlay manu naar beneden tevoorschijn komt.
+
+```EJS
+<div class="overlay-content">
+   <div class="click-away-menu">+</div>
+   <div class="menu-link-container">
+     <a href="#">Voor Mini</a>
+              <a href="#">Vini Mini Producten</a>
+              <a href="#">Over Ons</a>
+              <a href="#">Nieuws</a>
+              <a href="#">Contact</a>
+              <a href="#">Zoeken</a>
+   </div>
+</div>
+```
+```CSS
+.overlay-content{
+    position:absolute;
+    width:100vw;
+    height:100vh;
+    opacity: .95;
+    top: -100vh;
+    transition: 1s;
+    text-align: center;
+    place-items: center;
+    left:0;
+    background-color: var(--vinimini-dark-blue);
+    z-index: 200;
+}
+.menu-link-container{
+    display:flex;
+    flex-direction: column;
+    padding-top:calc(50vh - 6rem - 2.5rem);
+}
+.overlay-content a{
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: white;
+    text-decoration:none;
+}
+.visible-menu-overlay-content{
+    position:absolute;
+    left:0;
+    text-align: center;
+    width: 100vw;
+    top: 0vh;
+}
+.click-away-menu{
+    font-size: 5rem;
+    position:absolute;
+    right: 2rem;
+    top: .5rem;
+    rotate: 45deg;
+    color:white;
+    cursor: pointer;
+}
+```
+
+```JS
+const menu = document.querySelector('.menu-button')
+const overlayContent = document.querySelector('.overlay-content')
+const html = document.querySelector('html')
+const article = document.querySelector('article')
+const clickAwayMenu = document.querySelector('.click-away-menu')
+
+menu.addEventListener('click', menuContent)
+clickAwayMenu.addEventListener('click', menuAway)
+
+function menuContent(){
+    overlayContent.classList.add('visible-menu-overlay-content')
+    html.classList.add('overflow-y')
+    article.classList.add('pointer-event-none')
+}
+
+function menuAway(){
+    overlayContent.classList.remove('visible-menu-overlay-content')
+    html.classList.remove('overflow-y')
+    article.classList.remove('pointer-event-none')
+```
 
 ## Integreren
 ## Testen
