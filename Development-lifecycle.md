@@ -175,4 +175,9 @@ function menuAway(){
 ```
 
 ## Integreren
+
+Het integreren van de website heb ik weer via github en cyclic.sh gedaan. Cyclic.sh heeft de repository op github gebruikt om het te bouwen en online te publiceren.
+
 ## Testen
+
+Ik heb na bijna elke verandering die ik aanbracht getest of ik het gewenste resultaat had bereikt.
