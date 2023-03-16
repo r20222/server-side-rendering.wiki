@@ -174,6 +174,16 @@ function menuAway(){
     article.classList.remove('pointer-event-none')
 ```
 
+### .gitignore
+
+Ik heb tijdens de lessen geleerd hoe belangrijk gitignore kan zijn om sommige bestanden niet te uploaden naar github. Het kan bijvoorbeeld heel handig zijn om de node_modules niet allemaal up te loaden omdat deze heel veel ruimte in beslag zal nemen. Ik ben begonnen een file aan te maken die .gitignore heet, en daarna heb ik er de naam van de map ingezet die ik wil dat niet upgeload wordt naar github. Omdat ik de map al eerder op github had gezet heb ik die ook eerst moeten verwijderen voordat het zou werken. Daarna werd het door het fetchen ook lokaal van m'n computer verwijderd dus heb ik het er weer opgezet met npm install.
+
+
+### .prettierignore
+
+Ik heb een .prettierignore bestandje gemaakt die ik wil gaan gebruiken voor de head.ejs en de foot.ejs, helaas werkt het tot nu toe nog niet en probeer uit te vinden waarom.
+
+
 ## Integreren
 
 Het integreren van de website heb ik weer via github en cyclic.sh gedaan. Cyclic.sh heeft de repository op github gebruikt om het te bouwen en online te publiceren.
