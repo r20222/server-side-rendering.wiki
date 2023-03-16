@@ -184,6 +184,22 @@ Ik heb tijdens de lessen geleerd hoe belangrijk gitignore kan zijn om sommige be
 Ik heb een .prettierignore bestandje gemaakt die ik wil gaan gebruiken voor de head.ejs en de foot.ejs, helaas werkt het tot nu toe nog niet en probeer uit te vinden waarom.
 
 
+### afbeelding pinda presentje
+
+In de API van Vini Mini staan meerdere url's met een afbeelding van het pinda presentje. Ik wil gewoon de eerste afbeelding laten weergeven. Ik vond het moeilijk hoe ik dit voor elkaar kon krijgen, ik dacht eerst aan een forEach loop, maar ik wil dus alleen het 1e plaatje dus dat werkte niet. Ik vroeg aan de chatgpt of het mogelijk was om te maken met een for loop, en chatgpt gaf mij de volgende code:
+
+```EJS
+ <% } else if(product.titel === "Pinda presentje") { %> 
+                    <% for (var i = 0; i < product.plaatjes.length; i++) { %>
+                        <% if (i === 0) { %>
+                            <img class="article-img" src="<%= product.plaatjes[i].url %>" alt="pinda presentje">
+                        <% } %>
+                    <% } %>
+                <% } %> 
+```
+
+In de bovenstaande code word eerst gecontroleerd of het om het 'Pinda presentje' gaat. Daarna word de for loop gebruikt. Hier staat de i voor url, en zolang het i/url nummer kleiner is dan het aantal dat er is telt die er eentje bij op, waarna het if statement ermee wordt uitgevoerd. Als het url nummer 0, oftewel de 1e url is dan word daar het plaatje van weergegeven. `<%= product.plaatjes[i].url %>`.
+
 ## Integreren
 
 Het integreren van de website heb ik weer via github en cyclic.sh gedaan. Cyclic.sh heeft de repository op github gebruikt om het te bouwen en online te publiceren.
