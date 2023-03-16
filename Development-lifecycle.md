@@ -198,7 +198,7 @@ In de API van Vini Mini staan meerdere url's met een afbeelding van het pinda pr
                 <% } %> 
 ```
 
-In de bovenstaande code word eerst gecontroleerd of het om het 'Pinda presentje' gaat. Daarna word de for loop gebruikt. Hier staat de i voor url, en zolang het i/url nummer kleiner is dan het aantal dat er is telt die er eentje bij op, waarna het if statement ermee wordt uitgevoerd. Als het url nummer 0, oftewel de 1e url is dan word daar het plaatje van weergegeven. `<%= product.plaatjes[i].url %>`.
+In de bovenstaande code word eerst gecontroleerd of het om het 'Pinda presentje' gaat. Daarna word de for loop gebruikt. Hier staat de i voor url, en zolang het i/url nummer kleiner is dan het aantal dat er is telt die er eentje bij op, waarna het if statement ermee wordt uitgevoerd. Als het url nummer 0, oftewel de 1e url is dan word daar het plaatje van weergegeven. `<%= product.plaatjes[i].url %>`. Later bleek dat ik helemaal niet zo een uitgebrijde for loop nodig heb als ik gewoon dit schrijf in de src: `<%= product.plaatjes[0].url %>`. De [0] pakt hier de eerste url. 👍 
 
 ## Integreren
 
