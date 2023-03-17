@@ -9,3 +9,5 @@ Leervragen:
 * Ik ben nu ook nieuwsgierig geworden naar map(), filter() en reduce().
 
 * Hoe kan ik alle ejs pagina's dynamisch laten maken? 
+
+* dotenv toepassen
