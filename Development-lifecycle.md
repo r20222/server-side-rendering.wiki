@@ -258,6 +258,11 @@ Ik heb na bijna elke verandering die ik aanbracht getest of ik het gewenste resu
 
 ### Lighthouse test
 
-Ik heb een lighthouse test gedaan die de accessibility test van mijn website en daar zijn nog een aantal verbeterpunten.
+Ik heb een lighthouse test gedaan die de accessibility test van mijn website en daar waren nog een aantal verbeterpunten.
 
 ![image](https://user-images.githubusercontent.com/101579892/229353796-ac7c58b4-e03a-4577-83ec-cad27a744f57.png)
+
+Ik heb aan alle afbeeldingen een `alt` toegevoegd waardoor ik een positief resultaat kreeg uit de lighthouse test.
+
+![image](https://user-images.githubusercontent.com/101579892/229357793-0db33d06-456e-40e3-abcc-739c34a895e7.png)
+
