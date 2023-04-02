@@ -255,3 +255,9 @@ Het integreren van de website heb ik weer via github en cyclic.sh gedaan. Cyclic
 ## Testen
 
 Ik heb na bijna elke verandering die ik aanbracht getest of ik het gewenste resultaat had bereikt.
+
+### Lighthouse test
+
+Ik heb een lighthouse test gedaan die de accessibility test van mijn website en daar zijn nog een aantal verbeterpunten.
+
+![image](https://user-images.githubusercontent.com/101579892/229353796-ac7c58b4-e03a-4577-83ec-cad27a744f57.png)
