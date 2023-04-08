@@ -1,5 +1,3 @@
-# Best practices:
-
 ## Analyseren:
 * debriefing
 
