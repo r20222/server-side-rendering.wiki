@@ -27,6 +27,10 @@ Belangrijke info uit de API die ik kan gebruiken voor #20:
 
 Helaas hebben we geen gesprek gevoerd vandaag met Vini Mini, dus hebben we gezamenlijk de informatie die we nu hebben doorgenomen met elkaar, en de API bekeken.
 
+Bekijk hier het miroboard dat we hebben gemaakt:
+
+[Miro](https://miro.com/app/board/uXjVPiPejQ8=/)
+
 ## Ontwerpen
 
 Bekijk hieronder een aantal schetsen die ik heb gemaakt:
