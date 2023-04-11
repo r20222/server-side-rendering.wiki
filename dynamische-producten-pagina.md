@@ -9,7 +9,7 @@ Maak in ejs een producten pagina aan. Bijvoorbeeld genaamd `producten.ejs`.
 
 ## Stap 2
 
-Voeg de `head.ejs` en de `foot.ejs` toe met `<%- include('./partials/head.ejs') %>` en `<%- include('./partials/foot.ejs') %>`.
+Voeg in de `producten.ejs` de `head.ejs` en de `foot.ejs` toe met `<%- include('./partials/head.ejs') %>` en `<%- include('./partials/foot.ejs') %>`.
 
 ## Stap 3
 
