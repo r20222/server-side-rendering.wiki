@@ -8,6 +8,6 @@ Leervragen:
 
 * Ik ben nu ook nieuwsgierig geworden naar map(), filter() en reduce().
 
-* Hoe kan ik alle ejs pagina's dynamisch laten maken? 
+* Hoe kan ik alle ejs pagina's dynamisch laten maken? [Dit is gelukt! :)](https://github.com/r20222/server-side-rendering/wiki/dynamische-producten-pagina)
 
 * dotenv toepassen
