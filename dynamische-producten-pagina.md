@@ -1,6 +1,6 @@
 Het was mijn doel om te leren hoe ik ipv 10 verschillende product pagina's te hebben, maar 1 productpagina hoefde te hebben waar de juiste producten in gaan worden weergegeven op een dynamische manier.
  
-Na mijn Countries project snapte ik het idee goed en wilde ik mijn nieuwe opgedane kennis testen door het bij deze opdracht ook te maken.
+Na mijn Countries project snapte ik het idee goed en wilde ik mijn nieuwe opgedane kennis testen door het bij deze opdracht, 'server-side-rendering', ook te maken.
 Ik ga hier proberen het stap voor stap uit te leggen:
 
 ## Stap 1
