@@ -33,7 +33,7 @@ Ga naar de server.js om een route aan te maken naar de `producten.ejs` pagina.
 Bekijk deze onderstaande code:
 
 ```EJS
-app.get('/productpagina', async (request, response) => {
+app.get('/producten', async (request, response) => {
   const query = request.query.categorieId
   const productenUrl = url + `/producten?categorieId=${query}`
 
