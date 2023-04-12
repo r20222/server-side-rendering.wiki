@@ -42,7 +42,7 @@ app.get('/producten', async (request, response) => {
   })
 })
 ```
-Met `const query = request.query.categorieId` maak je een variabel van de categorieId die je had meegeven bij stap 3. En met `const productenUrl = url + `/producten?categorieId=${query}` maak je een variabel van de URL die de speciefieke producten informatie bevat van je opgevraagde producten. Met de fetchJson stuur je die informatie door naar de `producten.ejs` pagina.
+Met `const query = request.query.categorieId` maak je een variabel van de categorieId die je had meegeven bij stap 3. En met ```const productenUrl = url + `/producten?categorieId=${query}``` maak je een variabel van de URL die de speciefieke producten informatie bevat van je opgevraagde producten. Met de fetchJson stuur je die informatie door naar de `producten.ejs` pagina.
 
 ## Stap 5
 
